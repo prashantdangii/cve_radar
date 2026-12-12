@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:30:37+00:00",
+  "generatedAt": "2026-12-12T08:49:03+00:00",
   "source": {
     "kev": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
     "nvd": "https://nvd.nist.gov/"
@@ -8,8 +8,21 @@
     "minCvss": 8.0,
     "lookbackDays": 30
   },
-  "count": 34,
+  "count": 35,
   "items": [
+    {
+      "cveID": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "dateAdded": "2026-12-11",
+      "dueDate": "2026-12-14",
+      "ransomware": false,
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "cvss": null,
+      "kev": true
+    },
     {
       "cveID": "CVE-2026-147577",
       "vendor": "Fortinet",
